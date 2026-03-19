@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eco Nest Farm House Gallery – Explore our cow farm, fish farm, goat farm, poultry, and mushroom operations." />
+  <title>Gallery – Eco Nest Farm House</title>
+
+  <!-- Fonts: Space Grotesk + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .gallery-page-header {
+      padding-top: 160px;
+      padding-bottom: 60px;
+      text-align: center;
+      background: var(--grey-100);
+      margin-bottom: 40px;
+    }
+    .gallery-category {
+      margin-bottom: 80px;
+    }
+    .gallery-category h2 {
+      text-align: left;
+      border-bottom: 2px solid var(--green-pale);
+      padding-bottom: 12px;
+      margin-bottom: 32px;
+      display: inline-block;
+      min-width: 200px;
+    }
+    .gallery-category .gallery-masonry {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    @media (max-width: 900px) {
+      .gallery-category .gallery-masonry {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .gallery-category .gallery-masonry {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" id="navLogo">
+        <span class="logo-leaf">🌿</span>
+        <div>
+          <span class="logo-name">Eco Nest</span>
+          <span class="logo-sub">Farm House</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#home" class="nav-link">Home</a></li>
+        <li><a href="index.html#about" class="nav-link">About</a></li>
+        <li><a href="index.html#smart-farming" class="nav-link">Technology</a></li>
+        <li><a href="index.html#farms" class="nav-link">Our Farms</a></li>
+        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== SOCIAL SIDEBAR ======== -->
+  <aside class="social-sidebar">
+    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+  </aside>
+
+  <!-- ======== PAGE HEADER ======== -->
+  <section class="gallery-page-header">
+    <div class="container">
+      <p class="eyebrow">Visual Sitemap</p>
+      <h2>Farm <em>Gallery</em></h2>
+      <p class="body-text" style="max-width:600px; margin:0 auto;">Explore the diverse operations of Eco Nest Farm House through our comprehensive gallery. Discover the beauty of nature paired with modern sustainable farming.</p>
+    </div>
+  </section>
+
+  <!-- ======== GALLERY CONTENT ======== -->
+  
+  <section class="gallery-category container">
+    <h2>🐄 Cow Farm</h2>
+    <div class="gallery-masonry">
+      <div class="gal-item"><img src="images/cow-farm.png" alt="Cow Farm Overview" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1590483424131-0cfd6c6e7e59?w=800&q=80" alt="Cows grazing in organic pasture" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1529177114674-32ff5250ff51?w=800&q=80" alt="Milking facility technology" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <section class="gallery-category container">
+    <h2>🐟 Fish Farm</h2>
+    <div class="gallery-masonry">
+      <div class="gal-item"><img src="images/fish-farm.png" alt="Fish pond overview" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1516629731613-2b28c2e64ca6?w=800&q=80" alt="Aquaculture facility" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1534043464124-3be32fe000c9?w=800&q=80" alt="Freshly caught fish" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <section class="gallery-category container">
+    <h2>🐐 Goat Farm</h2>
+    <div class="gallery-masonry">
+      <div class="gal-item"><img src="images/goat-farm.png" alt="Goats roaming free" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1524024973431-2ad916746881?w=800&q=80" alt="Goat shelter and feed" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800&q=80" alt="Small goat herd" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <section class="gallery-category container">
+    <h2>🐓 Poultry</h2>
+    <div class="gallery-masonry">
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800&q=80" alt="Free-range hens" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1516362402324-419b4fcb5fdf?w=800&q=80" alt="Organic egg processing" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1598514982205-f36b96d1e8d4?w=800&q=80" alt="Poultry coop" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <section class="gallery-category container">
+    <h2>🍄 Mushroom</h2>
+    <div class="gallery-masonry">
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=800&q=80" alt="Mushroom cultivation" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1628157791834-6e8eb118c7d6?w=800&q=80" alt="Harvested organic mushrooms" loading="lazy" /></div>
+      <div class="gal-item"><img src="https://images.unsplash.com/photo-1554522436-05041a13eeb2?w=800&q=80" alt="Close-up of fresh mushrooms" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>🌿</span>
+          <div>
+            <span class="logo-name">Eco Nest</span>
+            <span class="logo-sub">Farm House</span>
+          </div>
+        </div>
+        <p>Sustainable, AI-powered farming in the heart of Tamil Nadu. Growing fresh, growing smart, growing green.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/919999999999" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#smart-farming">Technology</a></li>
+          <li><a href="index.html#farms">Our Farms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav">
+        <h5>Our Farms</h5>
+        <ul>
+          <li><a href="index.html#farmFeatured">🐄 Cow Farm</a></li>
+          <li><a href="index.html#farmFish">🐟 Fish Farm</a></li>
+          <li><a href="index.html#farmGoat">🐐 Goat Farm</a></li>
+          <li><a href="index.html#farmHen">🐓 Hen Farm</a></li>
+          <li><a href="index.html#farmMushroom">🍄 Mushroom Farm</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p><i class="fas fa-location-dot"></i> Kudavasal, Thiruvarur – 612601<br />Tamil Nadu, India</p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:econest@kvl.com">econest@kvl.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <p>© 2026 Eco Nest Farm House · Kudavasal, Tamil Nadu · Crafted with 💚</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // To enable the lightbox simple overlay on this page as well
+    document.querySelectorAll('.gal-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        const overlay = document.createElement('div');
+        overlay.style.cssText = `
+          position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9999;
+          display:flex;flex-direction:column;align-items:center;justify-content:center;
+          cursor:pointer;padding:20px;
+        `;
+        overlay.innerHTML = `
+          <img src="${img.src}" alt="${img.alt}" style="max-width:90%;max-height:85vh;border-radius:12px;box-shadow:0 24px 80px rgba(0,0,0,0.6);" />
+          <p style="color:rgba(255,255,255,0.7);font-family:'Space Grotesk',sans-serif;font-size:0.9rem;margin-top:16px;">${img.alt}</p>
+          <button style="position:absolute;top:20px;right:28px;background:none;border:none;color:white;font-size:2rem;cursor:pointer;opacity:0.7;" onclick="this.parentElement.remove()">✕</button>
+        `;
+        overlay.addEventListener('click', e => { if (e.target === overlay) overlay.remove(); });
+        document.body.appendChild(overlay);
+      });
+    });
+  </script>
+</body>
+</html>

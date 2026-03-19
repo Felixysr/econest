@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Eco Nest Farm House – AI-powered, solar-driven sustainable farming in Kudavasal, Tamil Nadu. Fresh organic milk, fish, goat, eggs, and mushrooms." />
+  <meta name="keywords" content="eco farm, Tamil Nadu organic farm, AI farming, Kudavasal, cow milk, fish farm, goat farm, hen farm, mushroom, sustainable agriculture" />
+  <title>Eco Nest Farm House – Sustainable Smart Farming, Kudavasal</title>
+
+  <!-- Fonts: Space Grotesk + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======== NAVBAR ======== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="navLogo">
+        <span class="logo-leaf">🌿</span>
+        <div>
+          <span class="logo-name">Eco Nest</span>
+          <span class="logo-sub">Farm House</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#smart-farming" class="nav-link">Technology</a></li>
+        <li><a href="#farms" class="nav-link">Our Farms</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======== SOCIAL SIDEBAR ======== -->
+  <aside class="social-sidebar">
+    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+  </aside>
+
+  <!-- ======== HERO ======== -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span> Kudavasal, Tamil Nadu · Est. 2020
+      </div>
+      <h1 class="hero-h1 reveal">
+        <span class="h1-thin">Welcome to</span><br />
+        <span class="h1-bold">Eco Nest</span><br />
+        <span class="h1-green">Farm House</span>
+      </h1>
+      <p class="hero-sub reveal">Smart Farming Powered by Nature &amp; AI — Rooted in Tamil Nadu, Built for Tomorrow.</p>
+      <div class="hero-actions reveal">
+        <a href="#farms" class="btn-solid" id="heroExploreFarms">Explore Our Farm <i class="fas fa-arrow-right"></i></a>
+        <a href="#about" class="btn-ghost" id="heroLearnMore">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float hcf-1">
+        <i class="fas fa-solar-panel"></i>
+        <span>100% Solar</span>
+      </div>
+      <div class="hero-card-float hcf-2">
+        <i class="fas fa-robot"></i>
+        <span>AI Monitored</span>
+      </div>
+      <div class="hero-card-float hcf-3">
+        <i class="fas fa-leaf"></i>
+        <span>Fully Organic</span>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="images/hero-drone.png" alt="Aerial drone shot of Eco Nest integrated farm – Tamil Nadu" class="hero-farm-img" />
+        <div class="hero-img-ring"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== INFO TICKER ======== -->
+  <div class="info-ticker">
+    <div class="ticker-content">
+      <span>🌱 100% Organic Farming</span><span class="ticker-dot">•</span>
+      <span>🤖 AI-Powered Smart Farm</span><span class="ticker-dot">•</span>
+      <span>🐄 Fresh Milk Production</span><span class="ticker-dot">•</span>
+      <span>🐟 Sustainable Fish Farming</span><span class="ticker-dot">•</span>
+      <span>☀️ Solar Powered Facility</span><span class="ticker-dot">•</span>
+      <span>🍄 Mushroom Cultivation</span><span class="ticker-dot">•</span>
+      <!-- Duplicate for seamless loop -->
+      <span aria-hidden="true">🌱 100% Organic Farming</span><span aria-hidden="true" class="ticker-dot">•</span>
+      <span aria-hidden="true">🤖 AI-Powered Smart Farm</span><span aria-hidden="true" class="ticker-dot">•</span>
+      <span aria-hidden="true">🐄 Fresh Milk Production</span><span aria-hidden="true" class="ticker-dot">•</span>
+      <span aria-hidden="true">🐟 Sustainable Fish Farming</span><span aria-hidden="true" class="ticker-dot">•</span>
+      <span aria-hidden="true">☀️ Solar Powered Facility</span><span aria-hidden="true" class="ticker-dot">•</span>
+      <span aria-hidden="true">🍄 Mushroom Cultivation</span><span aria-hidden="true" class="ticker-dot">•</span>
+    </div>
+  </div>
+
+  <!-- ======== STATS ======== -->
+  <section class="stats">
+    <div class="stats-inner">
+      <div class="stat reveal" id="stat1">
+        <span class="stat-num" data-count="5">0</span><span class="stat-sym">+</span>
+        <span class="stat-label">Farm Types</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal" id="stat2">
+        <span class="stat-num" data-count="100">0</span><span class="stat-sym">%</span>
+        <span class="stat-label">Organic Produce</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal" id="stat3">
+        <span class="stat-num" data-count="100">0</span><span class="stat-sym">%</span>
+        <span class="stat-label">Solar Powered</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal" id="stat4">
+        <span class="stat-num" data-count="365">0</span><span class="stat-sym"></span>
+        <span class="stat-label">Days Fresh Supply</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== ABOUT ======== -->
+  <section id="about" class="about">
+    <div class="container grid-2">
+      <div class="about-img-col reveal">
+        <img src="images/hero.png" alt="Eco Nest Farm Tamil Nadu landscape" class="about-img" />
+        <div class="about-img-tag">
+          <i class="fas fa-leaf"></i>
+          <div>
+            <strong>Established 2020</strong>
+            <small>Kudavasal, Tamil Nadu</small>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">Who We Are</p>
+        <h2>About <em>Eco Nest</em></h2>
+        <p class="body-text">Eco Nest Farm House is a fully integrated smart farm located in <strong>Kudavasal, Tamil Nadu</strong>. Combining traditional farming with modern AI-driven solutions, we produce high-quality natural products while maintaining sustainability through solar-powered operations.</p>
+        <div class="pillars">
+          <div class="pillar" id="pillarAI">
+            <div class="pillar-icon"><i class="fas fa-robot"></i></div>
+            <div>
+              <h4>AI Integrated Farming</h4>
+              <p>Smart sensors &amp; machine learning optimize every crop cycle</p>
+            </div>
+          </div>
+          <div class="pillar" id="pillarSustain">
+            <div class="pillar-icon"><i class="fas fa-recycle"></i></div>
+            <div>
+              <h4>Sustainable Practices</h4>
+              <p>Zero-waste composting &amp; eco-balanced water management</p>
+            </div>
+          </div>
+          <div class="pillar" id="pillarSolar">
+            <div class="pillar-icon"><i class="fas fa-solar-panel"></i></div>
+            <div>
+              <h4>Solar Powered Farmhouse</h4>
+              <p>100% rooftop solar energy powering all farm operations</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-solid" id="aboutContact">Visit Us <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== SMART FARMING ======== -->
+  <section id="smart-farming" class="smart-farming">
+    <div class="sf-bg">
+      <img src="images/smart-farming.png" alt="AI Smart Farming" />
+      <div class="sf-overlay"></div>
+    </div>
+    <div class="container vertical">
+      <div class="section-header centered reveal">
+        <p class="eyebrow light">Technology &amp; Innovation</p>
+        <h2 class="white">AI Powered <em>Sustainable Farming</em></h2>
+        <p class="body-text light">Cutting-edge technology meets traditional agriculture to create a future-forward farming experience.</p>
+      </div>
+      <div class="sf-grid">
+        <div class="sf-card reveal" id="sfCard1">
+          <div class="sf-icon-wrap"><i class="fas fa-brain"></i></div>
+          <h3>AI Monitoring</h3>
+          <p>Real-time AI sensors monitor soil health, crop growth, animal welfare, and environmental conditions — delivering instant insights.</p>
+        </div>
+        <div class="sf-card reveal" id="sfCard2">
+          <div class="sf-icon-wrap"><i class="fas fa-droplet"></i></div>
+          <h3>Smart Irrigation</h3>
+          <p>Precision drip irrigation driven by AI weather predictions and soil moisture sensors — reducing water waste by up to 60%.</p>
+        </div>
+        <div class="sf-card reveal" id="sfCard3">
+          <div class="sf-icon-wrap"><i class="fas fa-solar-panel"></i></div>
+          <h3>Solar Energy</h3>
+          <p>Rooftop solar panels generate 100% of the farm's electricity — powering AI systems, cold storage, and lighting with zero carbon.</p>
+        </div>
+        <div class="sf-card reveal" id="sfCard4">
+          <div class="sf-icon-wrap"><i class="fas fa-seedling"></i></div>
+          <h3>Green Energy</h3>
+          <p>Biogas from organic waste, rainwater harvesting, and wind energy create a completely self-sustaining eco-system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== OUR FARMS ======== -->
+  <section id="farms" class="farms">
+    <div class="container vertical">
+      <div class="section-header centered reveal">
+        <p class="eyebrow">Farm to Table</p>
+        <h2>Our <em>Farms</em></h2>
+        <p class="body-text">Diverse, thriving farms dedicated to delivering the freshest, most natural produce every single day.</p>
+      </div>
+
+      <!-- Cow Farm — full-width featured -->
+      <div class="farm-featured reveal" id="farmFeatured">
+        <div class="farm-featured-img">
+          <img src="images/cow-farm.png" alt="Cow Farm" />
+          <div class="farm-badge cow-badge">🐄 Dairy</div>
+        </div>
+        <div class="farm-featured-content">
+          <span class="featured-label">Featured Farm</span>
+          <h3>Cow Farm – Fresh &amp; Organic Milk</h3>
+          <p>Our cow farm produces fresh, hygienic milk using natural feeding methods and AI-monitored health systems. Every drop is tested for quality and safety before it reaches you.</p>
+          <ul class="farm-checks">
+            <li><i class="fas fa-circle-check"></i> Daily fresh milk supply</li>
+            <li><i class="fas fa-circle-check"></i> AI health monitoring</li>
+            <li><i class="fas fa-circle-check"></i> Antibiotic &amp; hormone free</li>
+            <li><i class="fas fa-circle-check"></i> Hygienic cold chain</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 4 Farm Cards Grid -->
+      <div class="farm-cards-grid">
+
+        <div class="farm-card reveal" id="farmFish">
+          <div class="farm-card-img">
+            <img src="images/fish-farm.png" alt="Fish Farm" />
+            <span class="farm-chip fish-chip">🐟 Aquaculture</span>
+          </div>
+          <div class="farm-card-body">
+            <h3>Fish Farm</h3>
+            <p>Sustainable aquaculture with clean water systems providing fresh, healthy fish year-round.</p>
+            <ul class="farm-checks small">
+              <li><i class="fas fa-circle-check"></i> Zero chemicals</li>
+              <li><i class="fas fa-circle-check"></i> Sustainably raised</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="farm-card reveal" id="farmGoat">
+          <div class="farm-card-img">
+            <img src="images/goat-farm.png" alt="Goat Farm" />
+            <span class="farm-chip goat-chip">🐐 Livestock</span>
+          </div>
+          <div class="farm-card-body">
+            <h3>Goat Farm</h3>
+            <p>Free-range goats raised in natural environments for premium quality milk and livestock.</p>
+            <ul class="farm-checks small">
+              <li><i class="fas fa-circle-check"></i> Free-range pasture</li>
+              <li><i class="fas fa-circle-check"></i> Natural diet</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="farm-card reveal" id="farmHen">
+          <div class="farm-card-img">
+            <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800&q=85&auto=format&fit=crop" alt="Hen Farm" />
+            <span class="farm-chip hen-chip">🐓 Poultry</span>
+          </div>
+          <div class="farm-card-body">
+            <h3>Hen Farm</h3>
+            <p>Fresh organic eggs daily from ethically kept, free-range hens in hygienic coops.</p>
+            <ul class="farm-checks small">
+              <li><i class="fas fa-circle-check"></i> Daily fresh eggs</li>
+              <li><i class="fas fa-circle-check"></i> Free-range hens</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="farm-card reveal" id="farmMushroom">
+          <div class="farm-card-img">
+            <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=800&q=85&auto=format&fit=crop" alt="Mushroom Farm" />
+            <span class="farm-chip mushroom-chip">🍄 Produce</span>
+          </div>
+          <div class="farm-card-body">
+            <h3>Mushroom Farm</h3>
+            <p>High-quality mushrooms cultivated in controlled environments for maximum freshness.</p>
+            <ul class="farm-checks small">
+              <li><i class="fas fa-circle-check"></i> Climate controlled</li>
+              <li><i class="fas fa-circle-check"></i> Rich in nutrients</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== GALLERY ======== -->
+  <section id="gallery" class="gallery">
+    <div class="container vertical">
+      <div class="section-header centered reveal">
+        <p class="eyebrow">Visual Journey</p>
+        <h2>Farm <em>Gallery</em></h2>
+        <p class="body-text" style="margin-bottom: 24px;">A living look into daily life at Eco Nest — where nature, innovation, and community thrive together.</p>
+        <a href="gallery.html" class="btn-ghost">View Full Gallery <i class="fas fa-arrow-right" style="margin-left:8px;"></i></a>
+      </div>
+
+      <div class="gallery-masonry">
+        <div class="gal-item tall reveal" id="gal1">
+          <img src="images/hero.png" alt="Tamil Nadu Farm Landscape" loading="lazy" />
+          <div class="gal-label">Farm Overview</div>
+        </div>
+        <div class="gal-item reveal" id="gal2">
+          <img src="images/cow-farm.png" alt="Cow Dairy Farm" loading="lazy" />
+          <div class="gal-label">Dairy Farm</div>
+        </div>
+        <div class="gal-item reveal" id="gal3">
+          <img src="images/fish-farm.png" alt="Aquaculture Fish Farm" loading="lazy" />
+          <div class="gal-label">Fish Farm</div>
+        </div>
+        <div class="gal-item reveal" id="gal4">
+          <img src="images/smart-farming.png" alt="Smart Farming Technology" loading="lazy" />
+          <div class="gal-label">AI Technology</div>
+        </div>
+        <div class="gal-item tall reveal" id="gal5">
+          <img src="images/goat-farm.png" alt="Goat Farm" loading="lazy" />
+          <div class="gal-label">Goat Farm</div>
+        </div>
+        <div class="gal-item reveal" id="gal6">
+          <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?w=800&q=80&auto=format&fit=crop" alt="Hen Poultry Farm" loading="lazy" />
+          <div class="gal-label">Poultry Farm</div>
+        </div>
+        <div class="gal-item reveal" id="gal7">
+          <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=800&q=80&auto=format&fit=crop" alt="Mushroom Farm" loading="lazy" />
+          <div class="gal-label">Mushroom Farm</div>
+        </div>
+        <div class="gal-item wide reveal" id="gal8">
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=1200&q=80&auto=format&fit=crop" alt="Tamil Nadu Green Fields" loading="lazy" />
+          <div class="gal-label">Tamil Nadu Fields</div>
+        </div>
+        <div class="gal-item reveal" id="gal9">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80&auto=format&fit=crop" alt="Organic Farm Produce" loading="lazy" />
+          <div class="gal-label">Organic Produce</div>
+        </div>
+        <div class="gal-item reveal" id="gal10">
+          <img src="https://images.unsplash.com/photo-1464207687429-7505649dae38?w=800&q=80&auto=format&fit=crop" alt="Solar Farm Technology" loading="lazy" />
+          <div class="gal-label">Solar Panels</div>
+        </div>
+      </div>
+      <p class="gallery-note reveal">📸 <em>More images will be added soon &nbsp;·&nbsp; Follow us on social media for daily farm updates</em></p>
+    </div>
+  </section>
+
+  <!-- ======== CONTACT ======== -->
+  <section id="contact" class="contact">
+    <div class="container vertical">
+      <div class="section-header centered reveal">
+        <p class="eyebrow">Find Us</p>
+        <h2>Visit <em>Eco Nest Farm</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="cinfo-item" id="cAddr">
+            <div class="cinfo-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <h4>Address</h4>
+              <p>ECO NEST FARM<br />Kudavasal, Thiruvarur – 612601<br />Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="cinfo-item" id="cEmail">
+            <div class="cinfo-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:econest@kvl.com">econest@kvl.com</a>
+            </div>
+          </div>
+          <div class="cinfo-item" id="cWA">
+            <div class="cinfo-icon whatsapp-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/919999999999" class="wa-btn" id="whatsappBtn" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-box reveal">
+          <h3>Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="fg">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Karthik" required />
+            </div>
+            <div class="fg">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="fg">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+            </div>
+            <button type="submit" class="btn-solid full" id="submitBtn"><i class="fas fa-paper-plane"></i> Send Message</button>
+            <div class="form-ok" id="formOk"><i class="fas fa-circle-check"></i> Thank you! We'll reply soon.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== MAP (BOTTOM) ======== -->
+  <section class="map-section">
+    <div class="map-top">
+      <div class="map-top-inner reveal">
+        <p class="eyebrow">Our Location</p>
+        <h2>📍 Kudavasal, Tamil Nadu</h2>
+        <p class="body-text">Come visit us at Eco Nest Farm. Experience sustainable farming, breathe fresh air, and take nature home with you.</p>
+      </div>
+    </div>
+    <div class="map-embed">
+      <iframe
+        title="Eco Nest Farm – Kudavasal, Thiruvarur, Tamil Nadu"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31371.95220394808!2d79.54258!3d10.95185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a552ba92a1af7b9%3A0x5db0f87d2f027a27!2sKudavasal%2C%20Tamil%20Nadu%20612601!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+        width="100%" height="500"
+        style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>🌿</span>
+          <div>
+            <span class="logo-name">Eco Nest</span>
+            <span class="logo-sub">Farm House</span>
+          </div>
+        </div>
+        <p>Sustainable, AI-powered farming in the heart of Tamil Nadu. Growing fresh, growing smart, growing green.</p>
+        <div class="footer-socials">
+          <a href="#" id="socialFB" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" id="socialIG" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" id="socialYT" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/919999999999" id="socialWA" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#smart-farming">Technology</a></li>
+          <li><a href="#farms">Our Farms</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav">
+        <h5>Our Farms</h5>
+        <ul>
+          <li><a href="#farmFeatured">🐄 Cow Farm</a></li>
+          <li><a href="#farmFish">🐟 Fish Farm</a></li>
+          <li><a href="#farmGoat">🐐 Goat Farm</a></li>
+          <li><a href="#farmHen">🐓 Hen Farm</a></li>
+          <li><a href="#farmMushroom">🍄 Mushroom Farm</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p><i class="fas fa-location-dot"></i> Kudavasal, Thiruvarur – 612601<br />Tamil Nadu, India</p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:econest@kvl.com">econest@kvl.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <p>© 2025 Eco Nest Farm House · Kudavasal, Tamil Nadu · Crafted with 💚</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
